@@ -14,6 +14,7 @@ require_once get_theme_file_path( 'inc/blocks.php' );
 require_once get_theme_file_path( 'inc/activation.php' );
 require_once get_theme_file_path( 'inc/settings.php' );
 require_once get_theme_file_path( 'inc/contact-form-7.php' );
+require_once get_theme_file_path( 'inc/draw-winner.php' );
 
 
 
